@@ -78,7 +78,7 @@
             "id": 478005513,
             "language": "MATLAB",
             "license": "NOASSERTION",
-            "last_commit": "2022-07-09T08:33:08Z",
+            "last_commit": "2026-12-14T13:30:56Z",
             "open_issues": 0,
             "owner": "KAIST-VCLAB",
             "repo": "SparseEllipsometry",
@@ -145,7 +145,7 @@
             "open_issues": 1,
             "owner": "PRIS-CV",
             "repo": "PolGS",
-            "stars": 28,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -184,10 +184,10 @@
             "language": "Jupyter Notebook",
             "license": "BSD-3-Clause",
             "last_commit": "2026-08-30T11:18:55Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "KAIST-VCLAB",
             "repo": "frame-free-polar-representation",
-            "stars": 3,
+            "stars": 15,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -258,7 +258,7 @@
             "open_issues": 3,
             "owner": "JimmyZou",
             "repo": "PolarHumanPoseShape",
-            "stars": 43,
+            "stars": 42,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -279,7 +279,7 @@
             "open_issues": 9,
             "owner": "kyotovision-public",
             "repo": "multimodal-material-segmentation",
-            "stars": 77,
+            "stars": 78,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -451,7 +451,7 @@
             "id": 587157290,
             "language": "Python",
             "license": null,
-            "last_commit": "2025-08-12T07:55:09Z",
+            "last_commit": "2026-12-31T17:45:03Z",
             "open_issues": 0,
             "owner": "fourson",
             "repo": "Polarization-Aware-Low-Light-Image-Enhancement",
@@ -513,7 +513,7 @@
             "open_issues": 1,
             "owner": "sony",
             "repo": "NeISF",
-            "stars": 27,
+            "stars": 28,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -605,7 +605,7 @@
             "open_issues": 1,
             "owner": "wind1117",
             "repo": "AAAI24-PCDNet",
-            "stars": 9,
+            "stars": 10,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -668,7 +668,7 @@
             "open_issues": 1,
             "owner": "mdyao",
             "repo": "PolarFree",
-            "stars": 72,
+            "stars": 73,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -710,7 +710,7 @@
             "open_issues": 2,
             "owner": "sony",
             "repo": "NeISFpp",
-            "stars": 6,
+            "stars": 7,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -727,7 +727,7 @@
             "id": 1017859180,
             "language": "Python",
             "license": null,
-            "last_commit": "2025-10-27T04:45:10Z",
+            "last_commit": "2026-12-31T17:45:44Z",
             "open_issues": 0,
             "owner": "fourson",
             "repo": "Polarimetric-Neural-Field-via-Unified-Complex-Valued-Wave-Representation",
@@ -748,11 +748,11 @@
             "id": 1021445292,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-02-22T07:53:25Z",
+            "last_commit": "2026-12-10T08:54:05Z",
             "open_issues": 0,
             "owner": "KAIST-VCLAB",
             "repo": "polarns",
-            "stars": 5,
+            "stars": 17,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -773,7 +773,7 @@
             "open_issues": 1,
             "owner": "PRIS-CV",
             "repo": "PolarAnything",
-            "stars": 35,
+            "stars": 36,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -836,7 +836,7 @@
             "open_issues": 3,
             "owner": "roydon-luo",
             "repo": "GenPolar",
-            "stars": 12,
+            "stars": 13,
             "topics": []
           },
           "first_seen": "2026-10-10T22:26:33.483Z"
@@ -891,7 +891,7 @@
             "open_issues": 3,
             "owner": "JimmyZou",
             "repo": "PolarHumanPoseShape",
-            "stars": 43,
+            "stars": 42,
             "topics": []
           },
           "first_seen": "2026-08-29T02:07:33.690Z"
@@ -1061,7 +1061,7 @@
             "id": 1166199563,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-06-18T06:14:53Z",
+            "last_commit": "2026-12-31T17:46:42Z",
             "open_issues": 0,
             "owner": "fourson",
             "repo": "PolFusion_plus",
@@ -1096,7 +1096,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T15:33:49.462Z",
+    "last_updated": "2027-01-02T00:36:37.401Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of awesome papers on Polarization Imaging",
@@ -1108,7 +1108,7 @@
       "open_issues": 0,
       "owner": "tkuri",
       "repo": "Awesome-Polarization",
-      "stars": 165,
+      "stars": 166,
       "topics": [
         "awesome-list",
         "awesome-lists",
